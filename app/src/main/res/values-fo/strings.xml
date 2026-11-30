@@ -81,9 +81,9 @@
     <string name="select_folder">Vel skjáttu</string>
     <string name="download_location_not_set">Eingin skjátta ásett til niðurtøkur</string>
     <string name="dialog_web_view_not_supported">WebView er ikki ein møgulleiki</string>
-    <string name="dialog_web_view_not_supported_message">WebViews eru ikki møgulligar á hesi eindini.\nInnlegg eina sínamillumvirkna WebView-verkseting ella skift til eina virkisføra eind.</string>
+    <string name="dialog_web_view_not_supported_message">WebViews eru ikki møgulligar á hesi eindini.\nInnlegg eina sínámillumvirkna WebView-verkseting ella skift til eina virkisføra eind.</string>
     <string name="dialog_web_view_outdated">WebView er ótíðarhóskandi</string>
-    <string name="dialog_web_view_outdated_message">WebView-verksetingin á hesi eindini er ov gomul.\nVinaliga uppstiga til eina útgávu ið er sínamillumvirkin.</string>
+    <string name="dialog_web_view_outdated_message">WebView-verksetingin á hesi eindini er ov gomul.\nVinaliga uppstiga til eina útgávu ið er sínámillumvirkin.</string>
     <string name="dialog_button_check_for_updates">Kanna eftir dagføringum</string>
     <string name="dialog_button_ignore">Legg ikki í</string>
     <string name="toast_reopen_after_change">Vinaliga endurbyrja appina eftir at broytingar eru framdar</string>
@@ -155,7 +155,7 @@
     <string name="store_videos_in_internal_storage">Goym kykmyndir í inngoymslu</string>
     <string name="video_player_native_description">Grundaður á ExoPlayer. Hevur virkisføri fyri fleiri kykmyndasniðum og er meira innbygdur í stýrikervið</string>
     <string name="external_player_mpv_description">Ein einfaldur, lítil og kravlítil ókeypis (og frælsur) kykmyndaspælari ið hevur virkisføri fyri fleiri ymisk margmiðlasnið.</string>
-    <string name="external_player_system_default_description">Lat spælaraval upp til kervið. Allir spælarar hava ikki líka gott sínamillumvirkni.</string>
+    <string name="external_player_system_default_description">Lat spælaraval upp til kervið. Allir spælarar hava ikki líka gott sínámillumvirkni.</string>
     <string name="pref_exoplayer_allow_background_audio_summary">Loyv kykmyndaspæli við einans ljóði í bakgrundini</string>
     <string name="pref_exoplayer_allow_background_audio">Ljóð í bakgrundini</string>
     <string name="stored_videos_in_internal_storage_desc">Kykmyndir so sum filmar og sjónvarpsrøðir verða varðveittar í inngoymslu apparinnar, ið gevur atgongd til tær frá sjálvari appini.</string>
